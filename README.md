@@ -8,8 +8,8 @@
 
 | Information | Details |
 |---|---|
-| Name | [Your Full Name] |
-| Student ID | [Your Student ID] |
+| Name | MUHAMMAD LUQMAN NUR HAKIM BIN KHAIRULLIZAM |
+| Student ID | 2026127657 |
 | Programme | Bachelor of Computer Science (Hons.) |
 | Course Code | CSC584 |
 | Course Name | Enterprise Programming |
